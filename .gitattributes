@@ -1,0 +1,4 @@
+dist_electron/win-unpacked/resources/backend.exe filter=lfs diff=lfs merge=lfs -text
+backend/build/backend/backend.pkg filter=lfs diff=lfs merge=lfs -text
+*.exe filter=lfs diff=lfs merge=lfs -text
+*.pkg filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+aiosqlite
+alembic
+pydantic-settings
+python-dotenv
+python-multipart
+reportlab
+bcrypt
+pandas
+openpyxl
+num2words
+PyMuPDF
